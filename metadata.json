@@ -1,0 +1,6 @@
+{
+  "name": "KuroDrive Cockpit",
+  "description": "Modern landscape automotive infotainment dashboard with live navigation, driving telemetry, media player, OBD2 gauges, and CarPlay / Android Auto bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
